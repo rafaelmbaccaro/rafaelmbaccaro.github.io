@@ -38,10 +38,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
   <!-- ✏️ TROQUE: o texto que aparece na aba do navegador. -->
-  <title>Eu curto astronomia</title>
+  <title>Quem sou eu</title>
 
   <style>
+
     /*
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Encode+Sans+Semi+Expanded:wght@100;200;300;700&display=swap" rel="stylesheet">
       ===============================================================
       🎨 CSS = a ROUPA do site
       ===============================================================
@@ -60,18 +64,42 @@
 
 
     /* ----- A PÁGINA INTEIRA (o fundo atrás de tudo) ----- */
+@import url('https://fonts.googleapis.com/css2?family=Encode+Sans+Semi+Expanded:wght@100;200;300;700&display=swap');
+.encode-sans-semi-expanded-thin {
+  font-family: "Encode Sans Semi Expanded", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+}
+
+.encode-sans-semi-expanded-extralight {
+  font-family: "Encode Sans Semi Expanded", sans-serif;
+  font-weight: 200;
+  font-style: normal;
+}
+
+.encode-sans-semi-expanded-light {
+  font-family: "Encode Sans Semi Expanded", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.encode-sans-semi-expanded-bold {
+  font-family: "Encode Sans Semi Expanded", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
     body {
       /* ✏️ TROQUE: a cor de fundo da página.
          Aqui é um degradê (uma cor virando outra) de cima para baixo.
          Quer uma cor só? Apague a linha de baixo e escreva, por exemplo:
          background: #1b1b3a;                                          */
-      background: linear-gradient(#1b1b3a, #4b2a6b);
+      background: linear-gradient(#BF955E, #4b2a6b);
 
       /* ✏️ TROQUE: o tipo de letra do site todo.
          Experimente: Verdana, Georgia, "Courier New", "Comic Sans MS",
          "Trebuchet MS" ou Impact. Se o computador não tiver a primeira,
          ele usa a próxima da lista.                                    */
-      font-family: "Trebuchet MS", Verdana, sans-serif;
+      font-family:"Trebuchet MS", Verdana, sans-serif;
 
       /* Espaço entre a borda da tela e o cartão. */
       padding: 24px 16px;
@@ -88,7 +116,7 @@
     /* ----- O CARTÃO (a caixa clara no meio, com o conteúdo) ----- */
     main {
       /* ✏️ TROQUE: a cor do cartão. */
-      background: #fff8e7;
+      background: #DEDDDC;
 
       /* ✏️ TROQUE: a cor do texto. */
       color: #2b2250;
@@ -98,13 +126,14 @@
 
       /* ✏️ TROQUE: o quanto os cantos são arredondados.
          0px = cantos retos · 40px = bem redondinho.                    */
-      border-radius: 24px;
+      border-radius: 20px;
 
       /* Largura máxima do cartão. No celular ele encolhe sozinho. */
       max-width: 640px;
 
       /* "auto" nas laterais centraliza o cartão na tela. */
       margin: 24px auto;
+padding: 40px;
 
       /* Espaço entre as linhas de texto (deixa mais fácil de ler). */
       line-height: 1.5;
@@ -136,17 +165,15 @@
       line-height: 1.2;
     }
 
-
-    /* ----- OS PARÁGRAFOS (p) ----- */
     p {
-      /* ✏️ TROQUE: o tamanho das letras do texto. */
       font-size: 20px;
+font-family: "Encode Sans Semi Expanded";
     }
 
 
     /* ----- OS SUBTÍTULOS ("3 coisas que eu curto", "Quero aprender") ----- */
     .subtitulo {
-      /* ✏️ TROQUE: a cor dos subtítulos. */
+ 
       color: #6b3fa0;
       font-size: 24px;
       font-weight: bold;
@@ -183,6 +210,10 @@
       opacity: 0.7;  /* deixa o texto um pouco mais clarinho */
       margin-top: 32px;
     }
+
+a{
+color: #0E26A1;
+}
   </style>
 </head>
 
@@ -205,39 +236,42 @@
 
     <!-- ✏️ TROQUE: o emoji que combina com o seu interesse.
          No Windows, aperte a tecla Windows + ponto (.) para abrir os emojis. -->
-    <p class="emoji">🔭</p>
+    <p class="emoji">🎧</p>
 
     <!-- ✏️ TROQUE: o título do seu site. <h1> é o título principal. -->
-    <h1>Eu curto astronomia</h1>
+    <h1>Gosto de ouvir músicas</h1>
 
     <!-- ✏️ TROQUE: uma ou duas frases contando sobre o seu interesse. -->
     <p>
-      Eu adoro olhar o céu à noite. Gosto de descobrir
-      o nome das estrelas e de imaginar como seria viajar até outro planeta.
+Ouço diversos estilos musicais. <BR> 
+Des de rap até mesmo samba
     </p>
 
     <!-- ✏️ TROQUE: o subtítulo da lista. -->
-    <p class="subtitulo">3 coisas que eu curto</p>
+    <p class="subtitulo">3 músicas</p>
 
     <!-- <ul> é uma lista. Cada <li> é um item dela.
          ✏️ TROQUE o texto de cada item. Quer mais um item?
          Copie uma linha inteira de <li> até </li> e cole embaixo. -->
     <ul>
-      <li>🪐 Ver os anéis de Saturno no telescópio</li>
-      <li>🌑 Acompanhar as fases da Lua</li>
-      <li>🚀 Assistir a lançamentos de foguetes ao vivo</li>
+      <li><a href="https://www.youtube.com/watch?v=swE2X-8XL10"> Odin </a></li>
+      <li><a href="https://www.youtube.com/watch?v=I7uJLIRrPN4">Prazes artificiais</a></li>
+      <li><a href="https://www.youtube.com/watch?v=fnlJw9H0xAM">The Search</a></li>
     </ul>
 
     <!-- ✏️ TROQUE: mais uma parte do site, com um subtítulo e um texto. -->
-    <p class="subtitulo">Quero aprender</p>
+    <p class="subtitulo">Melhores cantores</p>
     <p>
-      Um dia quero criar um aplicativo que mostra quais planetas
-      dá para ver no céu em cada noite.
+<ul>
+<li>Fabio Brazza</li>
+<ul>
     </p>
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/CHFUjjZJfkQ?si=7KNPGj_U14tSo5nm" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
     <!-- ✏️ TROQUE: o seu PRIMEIRO NOME ou um apelido. Também pode apagar.
          🔒 Nada de sobrenome, escola, cidade ou contato. -->
-    <p class="rodape">Feito com HTML e CSS por Astro ✨</p>
+    <p class="rodape">rafael.m.baccaro@gmail.com</p>
 
   </main>
 
@@ -280,3 +314,4 @@
   </script>
 </body>
 </html>
+
